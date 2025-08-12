@@ -1,0 +1,15 @@
+export const ENV = {
+  OPENWEATHER_API_KEY: 'your_openweather_api_key_here',
+  FIREBASE_API_KEY: 'your_firebase_api_key_here',
+  FIREBASE_AUTH_DOMAIN: 'your_project.firebaseapp.com',
+  FIREBASE_PROJECT_ID: 'your_project_id',
+  FIREBASE_STORAGE_BUCKET: 'your_project.firebasestorage.app',
+  FIREBASE_MESSAGING_SENDER_ID: 'your_messaging_sender_id',
+  FIREBASE_APP_ID: 'your_app_id',
+  FIREBASE_MEASUREMENT_ID: 'your_measurement_id',
+  APP_NAME: 'Weather App',
+  APP_VERSION: '1.0.0',
+  OPENWEATHER_BASE_URL: 'https://api.openweathermap.org/data/2.5',
+} as const;
+
+export type EnvKey = keyof typeof ENV; 
